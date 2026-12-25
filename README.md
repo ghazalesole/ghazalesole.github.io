@@ -4,7 +4,7 @@
 
 [Visit my portfolio](https://ghazalesole.github.io/)
 
-I’m a Purdue business analytics graduate student with two years of manufacturing analytics experience. I’m seeking a Summer 2027 internship in business intelligence, business analytics or customer insights.
+I’m a Purdue business analytics graduate student. I spent two years as a Junior Business Analyst at OmranBeton, a concrete manufacturer. I’m seeking a Summer 2027 internship in business intelligence, business analytics or customer insights.
 
 ## Selected work
 
