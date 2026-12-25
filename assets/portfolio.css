@@ -267,3 +267,10 @@ dialog[open]{width:100%;max-height:none;position:static;overflow:visible;box-sha
 nav .contact[aria-current]:hover{color:var(--contrast)}
 @media(max-width:54rem) and (min-width:45.001rem){.tools{min-height:2.95rem}}
 @media(max-width:45rem){.bio h2{max-width:23rem}.tools{text-wrap:pretty}}
+
+.bio h2.specialties{font-size:clamp(1rem,1.54vw,1.28rem);line-height:1.36;max-width:none;display:flex;gap:.08em .6em;flex-wrap:wrap}
+.specialties span{white-space:nowrap}
+.specialties span+span{padding-left:.6em;border-left:1px solid var(--wash)}
+@media(max-width:61rem){.bio h2.specialties{display:block;text-wrap:balance;font-size:1.18rem}.specialties span+span{padding:0;border:0}.specialties span:first-child:after{content:" ·"}.specialties span:last-child{display:block}}
+@media(max-width:25rem){.bio h2.specialties{font-size:1.05rem}}
+@media(max-width:22.5rem){.specialties span{display:block}.specialties span:first-child:after{content:""}}

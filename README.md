@@ -1,6 +1,8 @@
 # Ghazale Soleimani
 
-[Business intelligence and customer analytics portfolio](https://ghazalesole.github.io/)
+**Business Intelligence | Business Analytics | Customer Insights**
+
+[Visit my portfolio](https://ghazalesole.github.io/)
 
 I’m a Purdue business analytics graduate student with two years of manufacturing analytics experience. I’m seeking a Summer 2027 internship in business intelligence, business analytics or customer insights.
 
