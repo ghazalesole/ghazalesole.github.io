@@ -1,9 +1,20 @@
-# Ghazale Soleimani’s portfolio
+# Ghazale Soleimani
 
-I’m a business analytics graduate student at Purdue University. This GitHub Pages site covers my research, analytics projects, experience and skills.
+[Business intelligence and customer analytics portfolio](https://ghazalesole.github.io/)
 
-- [Retail customer segmentation — notebook and README](https://github.com/ghazalesole/customer-segmentation-rfm-kmeans)
-- [Austin bikeshare destination ID audit](projects/austin-bikeshare/README.md)
-- [Shopping incentives and purchase intention](projects/shopping-incentives/README.md)
+I’m a Purdue business analytics graduate student with two years of manufacturing analytics experience. I’m seeking a Summer 2027 internship in business intelligence, business analytics or customer insights.
 
-The site uses the [Maria theme by Andrei Alba](https://github.com/xocothemes/maria). See [the theme license](LICENSE) and [the Hanken Grotesk font license](licenses/Hanken-Grotesk.txt).
+## Selected work
+
+- [Uncle Joe’s Coffee](https://github.com/ghazalesole/uncle-joes-coffee) · [Dashboard](https://ghazalesole.github.io/uncle-joes-coffee/#reviews)
+- [Customer Segmentation](https://github.com/ghazalesole/customer-segmentation-rfm-kmeans) · [Dashboard](https://ghazalesole.github.io/customer-segmentation-rfm-kmeans/#audience)
+- [E-commerce Profitability & Returns](https://github.com/ghazalesole/ecommerce-profitability-returns) · [Simulator](https://ghazalesole.github.io/ecommerce-profitability-returns/#simulator)
+- [Digital Advertising Click Prediction](https://github.com/ghazalesole/digital-ad-click-prediction) · [Baseline chart](https://ghazalesole.github.io/digital-ad-click-prediction/)
+
+[Consumer behavior research](https://ghazalesole.github.io/#shopping-incentives) covers my thesis on online shopping incentives and a separate coauthored paper.
+
+## Website
+
+GitHub Pages serves the static HTML, CSS and JavaScript directly. Open `index.html` locally. The pages under `projects/`, `experience/`, `skills/`, `contact/` and `about/` preserve older links. The archived bikeshare audit uses the original stylesheet and theme script.
+
+The portrait and project previews are stored locally. Theme credits include [Maria by Andrei Alba](LICENSE), [Hanken Grotesk](licenses/Hanken-Grotesk.txt) and [Minimal Mistakes](LICENSE-Minimal-Mistakes.txt).

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="514" viewBox="0 0 1120 514" role="img" aria-labelledby="title desc">
+<title id="title">Observed clicks by share of ranked impressions</title>
+<desc id="desc">The highest scoring tenth contained 84 of 162 clicks. A random tenth would contain 16.2 clicks on average.</desc>
+<rect width="1120" height="514" rx="16" fill="#F6F9F9"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="38" y="44" fill="#122C3E" font-size="32" font-weight="700" text-anchor="start">How concentrated were the clicks?</text>
+<text x="39" y="80" fill="#485E70" font-size="19" font-weight="400" text-anchor="start">Logistic regression  /  12,000 validation impressions  /  162 observed clicks</text>
+<text x="38" y="119" fill="#122C3E" font-size="17" font-weight="700" text-anchor="start">Share of all clicks</text>
+<line x1="98" y1="420.0" x2="732" y2="420.0" stroke="#A4B8BE" stroke-width="1"/>
+<text x="82" y="426.0" fill="#485E70" font-size="17" font-weight="400" text-anchor="end">0%</text>
+<text x="98.0" y="449" fill="#485E70" font-size="17" font-weight="400" text-anchor="middle">0%</text>
+<line x1="98" y1="364.0" x2="732" y2="364.0" stroke="#CEDCDC" stroke-width="1"/>
+<text x="82" y="370.0" fill="#485E70" font-size="17" font-weight="400" text-anchor="end">20%</text>
+<text x="224.8" y="449" fill="#485E70" font-size="17" font-weight="400" text-anchor="middle">20%</text>
+<line x1="98" y1="308.0" x2="732" y2="308.0" stroke="#CEDCDC" stroke-width="1"/>
+<text x="82" y="314.0" fill="#485E70" font-size="17" font-weight="400" text-anchor="end">40%</text>
+<text x="351.6" y="449" fill="#485E70" font-size="17" font-weight="400" text-anchor="middle">40%</text>
+<line x1="98" y1="252.0" x2="732" y2="252.0" stroke="#CEDCDC" stroke-width="1"/>
+<text x="82" y="258.0" fill="#485E70" font-size="17" font-weight="400" text-anchor="end">60%</text>
+<text x="478.4" y="449" fill="#485E70" font-size="17" font-weight="400" text-anchor="middle">60%</text>
+<line x1="98" y1="196.0" x2="732" y2="196.0" stroke="#CEDCDC" stroke-width="1"/>
+<text x="82" y="202.0" fill="#485E70" font-size="17" font-weight="400" text-anchor="end">80%</text>
+<text x="605.2" y="449" fill="#485E70" font-size="17" font-weight="400" text-anchor="middle">80%</text>
+<line x1="98" y1="140.0" x2="732" y2="140.0" stroke="#CEDCDC" stroke-width="1"/>
+<text x="82" y="146.0" fill="#485E70" font-size="17" font-weight="400" text-anchor="end">100%</text>
+<text x="732.0" y="449" fill="#485E70" font-size="17" font-weight="400" text-anchor="middle">100%</text>
+<text x="415" y="490" fill="#122C3E" font-size="18" font-weight="700" text-anchor="middle">Share of impressions, highest scores first</text>
+<line x1="98" y1="420" x2="732" y2="140" stroke="#7A8D99" stroke-width="2.5" stroke-dasharray="8 7"/>
+<text x="508" y="320" fill="#485E70" font-size="17" font-weight="400" text-anchor="start">Random ranking</text>
+<polyline points="98,420 161.4,274.81 224.8,243.7 288.2,207.41 351.6,195.31 415.0,178.02 478.4,165.93 541.8,162.47 605.2,152.1 668.6,148.64 732.0,140.0" stroke="#00796C" stroke-linejoin="round" stroke-width="4.5" fill="none"/>
+<line x1="161.4" y1="274.81" x2="161.4" y2="420" stroke="#00796C" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="155.4" y="255.81" fill="#00796C" font-size="19" font-weight="700" text-anchor="middle">51.9%</text>
+<circle cx="161.4" cy="274.81" r="7" fill="#00796C" stroke="#F6F9F9" stroke-width="2"/>
+<circle cx="224.8" cy="243.7" r="4.5" fill="#00796C" stroke="#F6F9F9" stroke-width="2"/>
+<line x1="288.2" y1="207.41" x2="288.2" y2="420" stroke="#00796C" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="282.2" y="188.41" fill="#00796C" font-size="19" font-weight="700" text-anchor="middle">75.9%</text>
+<circle cx="288.2" cy="207.41" r="7" fill="#00796C" stroke="#F6F9F9" stroke-width="2"/>
+<circle cx="351.6" cy="195.31" r="4.5" fill="#00796C" stroke="#F6F9F9" stroke-width="2"/>
+<circle cx="415.0" cy="178.02" r="4.5" fill="#00796C" stroke="#F6F9F9" stroke-width="2"/>
+<circle cx="478.4" cy="165.93" r="4.5" fill="#00796C" stroke="#F6F9F9" stroke-width="2"/>
+<circle cx="541.8" cy="162.47" r="4.5" fill="#00796C" stroke="#F6F9F9" stroke-width="2"/>
+<circle cx="605.2" cy="152.1" r="4.5" fill="#00796C" stroke="#F6F9F9" stroke-width="2"/>
+<circle cx="668.6" cy="148.64" r="4.5" fill="#00796C" stroke="#F6F9F9" stroke-width="2"/>
+<circle cx="732.0" cy="140.0" r="4.5" fill="#00796C" stroke="#F6F9F9" stroke-width="2"/>
+<rect x="782" y="116" width="307" height="335" rx="14" fill="#123346"/>
+<text x="809" y="155" fill="#90E4D2" font-size="15" font-weight="700" text-anchor="start">TOP 10%   /   1,200 IMPRESSIONS</text>
+<text x="809" y="205" fill="#FFFFFF" font-size="30" font-weight="700" text-anchor="start">84 of 162 clicks</text>
+<text x="809" y="240" fill="#E2ECF0" font-size="20" font-weight="400" text-anchor="start">7.00% click rate</text>
+<text x="809" y="266" fill="#E2ECF0" font-size="18" font-weight="400" text-anchor="start">5.19× the overall rate</text>
+<text x="809" y="321" fill="#90E4D2" font-size="15" font-weight="700" text-anchor="start">TOP 30%   /   3,600 IMPRESSIONS</text>
+<text x="809" y="371" fill="#FFFFFF" font-size="30" font-weight="700" text-anchor="start">123 of 162 clicks</text>
+<text x="809" y="406" fill="#E2ECF0" font-size="20" font-weight="400" text-anchor="start">3.42% click rate</text>
+<text x="809" y="432" fill="#E2ECF0" font-size="18" font-weight="400" text-anchor="start">2.53× the overall rate</text>
+<line x1="809" y1="287" x2="1061" y2="287" stroke="#456572" stroke-width="1"/>
+</g></svg>
